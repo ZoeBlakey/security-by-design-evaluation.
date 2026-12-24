@@ -10,8 +10,8 @@ The work was developed as evidence for an NCFE Cyber Security assessment and dem
 
 ## Contents
 
-- [Evaluation report](security-by-design-report.md) — complete editable report
-- [Example risk assessment](risk-assessment.md) — standalone supporting evidence
+- [Evaluation report](security-by-design-report.md) 
+- [Example risk assessment](risk-assessment.md) 
 
 ## Topics covered
 
